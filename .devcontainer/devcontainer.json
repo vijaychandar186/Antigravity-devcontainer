@@ -1,0 +1,19 @@
+{
+	"name": "Antigravity",
+	"image": "mcr.microsoft.com/devcontainers/base:noble",
+	"forwardPorts": [6080],
+	"portsAttributes": {
+		"6080": {
+			"label": "Antigravity (noVNC)",
+			"onAutoForward": "openBrowser"
+		}
+	},
+	"onCreateCommand": "bash .devcontainer/setup.sh",
+	"remoteUser": "vscode",
+	"features": {
+		"ghcr.io/devcontainers/features/docker-in-docker:2": {}
+	},
+	"settings": {
+		"remote.autoForwardPorts": false
+	}
+}
