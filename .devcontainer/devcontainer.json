@@ -11,7 +11,7 @@
 	"onCreateCommand": "bash .devcontainer/setup.sh",
 	"remoteUser": "vscode",
 	"features": {
-		"ghcr.io/devcontainers/features/docker-in-docker:2": {}
+		"ghcr.io/devcontainers/features/docker-in-docker:3": {}
 	},
 	"settings": {
 		"remote.autoForwardPorts": false
